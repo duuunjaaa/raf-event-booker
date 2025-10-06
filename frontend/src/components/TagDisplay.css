@@ -1,0 +1,22 @@
+.tag-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.tag-item {
+    display: inline-block;
+    padding: 5px 10px;
+    background-color: #f0f0f0; /* svetlo siva pozadina */
+    border: 1px solid #ccc;    /* tanki okvir */
+    border-radius: 16px;       /* zaokruženi "balončić" */
+    text-decoration: none;      /* uklanja underline */
+    color: #333;
+    font-size: 0.9rem;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+.tag-item:hover {
+    background-color: #007bff; /* plava pri hover-u */
+    color: #fff;
+}

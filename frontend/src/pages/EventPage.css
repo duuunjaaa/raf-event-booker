@@ -1,0 +1,16 @@
+.event-page {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px; /* razmak između kolona */
+    align-items: start;
+}
+
+.event-left {
+    display: flex;
+    flex-direction: column;
+    gap: 16px; /* razmak između <Card> i <TagDisplay> */
+}
+
+.event-right {
+    /* po potrebi dodati padding ili max-width */
+}
