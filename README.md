@@ -15,7 +15,11 @@ Built as a project for the university course *Web Programming*.
 - Event details with tags, comments, and likes/dislikes
  
 ## Tech Stack
- 
-- **Frontend:** React, Vite, React Router, React Bootstrap, Axios
-- **Backend:** JAX-RS
+
+- **Frontend:** React, Vite, React Router, React Bootstrap
+- **Backend:** Java, JAX-RS, Maven
 - **Database:** MySQL
+  
+## Possible Improvements
+
+The project could be extended by finishing the features that were not completed during the course, such as the RSVP system with capacity limits and likes/dislikes for events and comments. Other improvements could include replacing the plain JDBC data access with an ORM like Hibernate, and adding more thorough input validation.
